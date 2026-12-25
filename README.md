@@ -1,2 +1,1 @@
-# journal-updates
-Trading Journal Updates
+# Updates
